@@ -1,0 +1,5 @@
+# Store text with LF and check it out with LF, whatever the local Git settings.
+* text=auto eol=lf
+
+# The Windows wrapper script is generated with CRLF line endings.
+*.cmd text eol=crlf
