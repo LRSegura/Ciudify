@@ -1,0 +1,41 @@
+# Build output
+target/
+
+# Logs and dumps: never commit real logs. Use synthetic *.fixture files in tests.
+*.log
+*.log.*
+*.hprof
+*.jfr
+core.[0-9]*
+
+# Local databases and indexes, with their WAL/SHM/journal files
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.jks
+.claude/settings.local.json
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*~
+
+# Operating system and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
