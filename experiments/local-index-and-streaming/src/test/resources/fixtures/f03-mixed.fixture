@@ -1,0 +1,6 @@
+2026-01-15 10:05:00,000 INFO [example.App] (worker) Start
+2026-01-15 10:05:01,000 ERROR [example.App] (unclosed worker
+    line associated with malformed candidate
+[WARN ] 2026-01-15 10:05:02.000 [Worker] ExampleComponent [  ] - Foreign header
+    foreign continuation
+2026-01-15 10:05:03,000 ERROR [example.App] (worker) Recovery

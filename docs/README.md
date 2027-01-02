@@ -49,13 +49,24 @@ ask the project owner. Do not invent behavior.
 
 ## Current increment
 
-**P0.1 — Project Bootstrap**, awaiting review by the project owner.
+**P1.1 — Technical PoC: Reading, Integrity and Indexing**, experiment implemented,
+measured and corrected after two independent reviews; it awaits the owner's review. Working branch:
+`spike/local-index-and-streaming`.
+
+- [P1.1 implementation plan](implementation/Ciudify-P1.1-Implementation-Plan.md) (version 1.0, proposed)
+- [P1.1 delivery report](implementation/P1.1-Delivery-Report.md), with the findings of both reviews
+- [Experiment](../experiments/local-index-and-streaming/README.md): opt-in module, not part of the product
+- Normative scope: H1/H1.1 Implementation Plan §§5.1 and 5.3.
+
+**Completed: P0.1 — Project Bootstrap**, accepted by the project owner and integrated
+into `main` through [PR #1](https://github.com/LRSegura/Ciudify/pull/1) and
+[PR #2](https://github.com/LRSegura/Ciudify/pull/2).
 
 - [P0.1 specification](implementation/Ciudify-P0.1-Project-Bootstrap-Implementation-Plan.md) (version 1.0)
 - [P0.1 delivery report](implementation/P0.1-Delivery-Report.md)
 
-Next: P1.1, a technical proof of concept for file reading and the local index. It is
-described in section 5 of the plan and starts only after P0.1 is accepted.
+Next after P1.1 acceptance: P1.2 — Search, Packaging and Experiments. The full P1
+feasibility gate remains open until P1.2 and the owner's review of the evidence.
 
 ## Still open
 

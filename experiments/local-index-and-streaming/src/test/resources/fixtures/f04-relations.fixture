@@ -1,0 +1,10 @@
+2026-01-15 10:30:01,124 ERROR [org.example.App] (worker-1) Failed
+org.example.OuterException: Outer
+    at org.example.App.run(App.java:10)
+    Suppressed: org.example.ResourceIssue: Synthetic suppressed
+        at org.example.Close.run(Close.java:20)
+    Caused by: org.example.NestedIssue: Synthetic nested cause
+        at org.example.Close.tryClose(Close.java:21)
+Caused by: java.lang.IllegalArgumentException: Synthetic cause
+    at org.example.Validator.validate(Validator.java:30)
+    ... 1 more

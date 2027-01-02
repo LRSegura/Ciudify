@@ -1,0 +1,21 @@
+unrecognized prefix
+2026-01-15 09:00:00,000 INFO  [example.App] (worker-1) started
+2026-01-15 10:00:00,000 ERROR [example.App] (worker-1) retry
+example.AException: first
+	at example.App.run(App.java:1)
+Caused by: example.BException: cause
+	at example.App.run(App.java:2)
+2026-01-15 10:00:00,000 WARNING [example.App] (worker-1) invalid
+example.AException: first
+	at example.App.run(App.java:1)
+	Suppressed: example.BException: suppressed
+		at example.App.close(App.java:3)
+Caused by: example.BException: cause
+	at example.App.run(App.java:2)
+2026-01-15 11:00:00,000 ERROR [example.Other] (worker-2) retry
+2026-01-15 09:00:00,000 INFO  [example.Other] (worker-2) recovered
+example.BException: primary
+	at example.Other.run(Other.java:4)
+2026-13-45 10:00:00,000 CUSTOM [example.App] (worker-1) retry
+2026-01-15 10:00:00,000 DEBUG [example.Other] (worker-2) duplicate
+2026-01-15 10:00:00,000 DEBUG [example.Other] (worker-2) duplicate
