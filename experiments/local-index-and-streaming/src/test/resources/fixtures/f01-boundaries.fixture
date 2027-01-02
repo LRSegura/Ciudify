@@ -1,0 +1,13 @@
+orphan prefix line
+2026-01-15 10:00:00,001 INFO  [example.App] (worker-1) Started
+2026-01-15 10:00:00,001 WARNING [example.App] (worker-1) Warning
+java.lang.IllegalStateException: synthetic
+    at example.App.run(App.java:10)
+Caused by: java.lang.IllegalArgumentException: synthetic
+    at example.Validator.run(Validator.java:20)
+2026-01-15 10:00:01,001 SEVERE [example.App] (worker-2) No throwable
+2026-01-15 10:00:02,001 INFO  [stdout] (worker-3) 2026-01-15T14:00:02Z DEBUG Internal message
+    2026-01-15 10:00:02,002 ERROR [example.Nested] (worker-3) Embedded looking header
+    resource-A
+    resource-B
+2026-02-30 10:00:03,001 NOTICE [null] (worker-1) Invalid date, unknown level

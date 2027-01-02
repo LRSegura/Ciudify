@@ -39,11 +39,15 @@
     <!-- Test dependencies. -->
     <junit.version>6.1.3</junit.version>
 
+    <!-- Experimental dependencies: only the opt-in p1.1 module declares them. -->
+    <sqlite-jdbc.version>3.55.0.0</sqlite-jdbc.version>
+
     <!-- Build plugins. -->
     <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
     <maven-enforcer-plugin.version>3.8.0</maven-enforcer-plugin.version>
+    <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
     <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
     <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
     <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
@@ -57,6 +61,11 @@
         <version>${junit.version}</version>
         <type>pom</type>
         <scope>import</scope>
+      </dependency>
+      <dependency>
+        <groupId>org.xerial</groupId>
+        <artifactId>sqlite-jdbc</artifactId>
+        <version>${sqlite-jdbc.version}</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
@@ -83,6 +92,14 @@
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-enforcer-plugin</artifactId>
           <version>${maven-enforcer-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-failsafe-plugin</artifactId>
+          <version>${maven-failsafe-plugin.version}</version>
+          <configuration>
+            <failIfNoTests>true</failIfNoTests>
+          </configuration>
         </plugin>
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
@@ -135,4 +152,14 @@
       </plugin>
     </plugins>
   </build>
+
+  <profiles>
+    <!-- Opt-in P1.1 experiment. It is never part of the default reactor. -->
+    <profile>
+      <id>p1.1</id>
+      <modules>
+        <module>experiments/local-index-and-streaming</module>
+      </modules>
+    </profile>
+  </profiles>
 </project>

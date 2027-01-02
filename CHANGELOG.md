@@ -15,3 +15,5 @@ No version has been released yet. Log analysis is not implemented.
 - Continuous integration workflow for Linux and JDK 25.
 - Approved specifications, architecture decision records and implementation plan under `docs/`.
 - `AGENTS.md` with working instructions for development agents.
+- P1.1 experiment on file reading, integrity and a SQLite metadata index, in an opt-in Maven
+  module (`-Pp1.1`). It is not part of the product or of the default build.
